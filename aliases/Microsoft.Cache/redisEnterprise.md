@@ -51,4 +51,8 @@
 | `properties.privateEndpointConnections[*].properties.groupIds` | `Microsoft.Cache/redisEnterprise/privateEndpointConnections[*].groupIds` |
 | `properties.privateEndpointConnections[*].properties.groupIds[*]` | `Microsoft.Cache/redisEnterprise/privateEndpointConnections[*].groupIds[*]` |
 | `properties.migratedEndpoint` | `Microsoft.Cache/redisEnterprise/migratedEndpoint` |
+| `properties.firewallRules` | `Microsoft.Cache/redisEnterprise/firewallRules` |
+| `properties.firewallRules[*]` | `Microsoft.Cache/redisEnterprise/firewallRules[*]` |
+| `properties.firewallRules[*].name` | `Microsoft.Cache/redisEnterprise/firewallRules[*].name` |
+| `properties.firewallRules[*].sourceAddressPrefix` | `Microsoft.Cache/redisEnterprise/firewallRules[*].sourceAddressPrefix` |
 

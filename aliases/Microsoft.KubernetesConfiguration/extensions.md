@@ -55,4 +55,22 @@
 | `properties.installedVersion` | `Microsoft.KubernetesConfiguration/extensions/installedVersion` |
 | `properties.currentVersion` | `Microsoft.KubernetesConfiguration/extensions/currentVersion` |
 | `properties.isSystemExtension` | `Microsoft.KubernetesConfiguration/extensions/isSystemExtension` |
+| `properties.aksAssignedIdentity.objectId` | `Microsoft.KubernetesConfiguration/extensions/aksAssignedIdentity.objectId` |
+| `properties.aksAssignedIdentity.clientId` | `Microsoft.KubernetesConfiguration/extensions/aksAssignedIdentity.clientId` |
+| `properties.aksAssignedIdentity.resourceId` | `Microsoft.KubernetesConfiguration/extensions/aksAssignedIdentity.resourceId` |
+| `properties.autoUpgradeMode` | `Microsoft.KubernetesConfiguration/extensions/autoUpgradeMode` |
+| `properties.managementDetails` | `Microsoft.KubernetesConfiguration/extensions/managementDetails` |
+| `properties.managementDetails.category` | `Microsoft.KubernetesConfiguration/extensions/managementDetails.category` |
+| `properties.managementDetails.accessDetails` | `Microsoft.KubernetesConfiguration/extensions/managementDetails.accessDetails` |
+| `properties.managementDetails.accessDetails[*]` | `Microsoft.KubernetesConfiguration/extensions/managementDetails.accessDetails[*]` |
+| `properties.managementDetails.accessDetails[*].entity` | `Microsoft.KubernetesConfiguration/extensions/managementDetails.accessDetails[*].entity` |
+| `properties.managementDetails.accessDetails[*].allowedActions` | `Microsoft.KubernetesConfiguration/extensions/managementDetails.accessDetails[*].allowedActions` |
+| `properties.managementDetails.accessDetails[*].allowedActions[*]` | `Microsoft.KubernetesConfiguration/extensions/managementDetails.accessDetails[*].allowedActions[*]` |
+| `properties.managementDetails.accessDetails[*].description` | `Microsoft.KubernetesConfiguration/extensions/managementDetails.accessDetails[*].description` |
+| `properties.additionalDetails` | `Microsoft.KubernetesConfiguration/extensions/additionalDetails` |
+| `properties.additionalDetails.docs` | `Microsoft.KubernetesConfiguration/extensions/additionalDetails.docs` |
+| `properties.additionalDetails.releaseNotes` | `Microsoft.KubernetesConfiguration/extensions/additionalDetails.releaseNotes` |
+| `properties.additionalDetails.troubleshootingGuide` | `Microsoft.KubernetesConfiguration/extensions/additionalDetails.troubleshootingGuide` |
+| `properties.extensionState` | `Microsoft.KubernetesConfiguration/extensions/extensionState` |
+| `managedBy` | `Microsoft.KubernetesConfiguration/extensions/managedBy` |
 

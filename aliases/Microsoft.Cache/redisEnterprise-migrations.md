@@ -12,4 +12,5 @@
 | `properties.statusDetails` | `Microsoft.Cache/redisEnterprise/migrations/statusDetails` |
 | `properties.creationTime` | `Microsoft.Cache/redisEnterprise/migrations/creationTime` |
 | `properties.lastModifiedTime` | `Microsoft.Cache/redisEnterprise/migrations/lastModifiedTime` |
+| `properties.rollbackEligibleUntil` | `Microsoft.Cache/redisEnterprise/migrations/rollbackEligibleUntil` |
 

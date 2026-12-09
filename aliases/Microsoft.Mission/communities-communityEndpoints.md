@@ -18,4 +18,21 @@
 | `properties.ruleCollection[*].endpointRuleName` | `Microsoft.Mission/communities/communityEndpoints/ruleCollection[*].endpointRuleName` |
 | `properties.ruleCollection[*].ports` | `Microsoft.Mission/communities/communityEndpoints/ruleCollection[*].ports` |
 | `properties.updateMode` | `Microsoft.Mission/communities/communityEndpoints/updateMode` |
+| `properties.ruleCollection[*].direction` | `Microsoft.Mission/communities/communityEndpoints/ruleCollection[*].direction` |
+| `properties.syncTo` | `Microsoft.Mission/communities/communityEndpoints/syncTo` |
+| `properties.syncTo[*]` | `Microsoft.Mission/communities/communityEndpoints/syncTo[*]` |
+| `properties.syncFrom` | `Microsoft.Mission/communities/communityEndpoints/syncFrom` |
+| `properties.syncStatus` | `Microsoft.Mission/communities/communityEndpoints/syncStatus` |
+| `properties.syncDestinationStatuses` | `Microsoft.Mission/communities/communityEndpoints/syncDestinationStatuses` |
+| `properties.syncDestinationStatuses[*]` | `Microsoft.Mission/communities/communityEndpoints/syncDestinationStatuses[*]` |
+| `properties.syncDestinationStatuses[*].destinationId` | `Microsoft.Mission/communities/communityEndpoints/syncDestinationStatuses[*].destinationId` |
+| `properties.syncDestinationStatuses[*].status` | `Microsoft.Mission/communities/communityEndpoints/syncDestinationStatuses[*].status` |
+| `properties.syncDestinationStatuses[*].errorMessage` | `Microsoft.Mission/communities/communityEndpoints/syncDestinationStatuses[*].errorMessage` |
+| `properties.syncDestinationStatuses[*].lastSyncTime` | `Microsoft.Mission/communities/communityEndpoints/syncDestinationStatuses[*].lastSyncTime` |
+| `properties.syncPerformedBy` | `Microsoft.Mission/communities/communityEndpoints/syncPerformedBy` |
+| `properties.syncPerformedBy.principalId` | `Microsoft.Mission/communities/communityEndpoints/syncPerformedBy.principalId` |
+| `properties.syncPerformedBy.principalType` | `Microsoft.Mission/communities/communityEndpoints/syncPerformedBy.principalType` |
+| `properties.syncPerformedBy.tenantId` | `Microsoft.Mission/communities/communityEndpoints/syncPerformedBy.tenantId` |
+| `properties.syncPerformedBy.performedAt` | `Microsoft.Mission/communities/communityEndpoints/syncPerformedBy.performedAt` |
+| `properties.syncPerformedBy.correlationId` | `Microsoft.Mission/communities/communityEndpoints/syncPerformedBy.correlationId` |
 

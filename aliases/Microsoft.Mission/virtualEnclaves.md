@@ -114,4 +114,24 @@
 | `properties.monitoringSettings.flowLogDestination.destinationType` | `Microsoft.Mission/virtualEnclaves/monitoringSettings.flowLogDestination.destinationType` |
 | `properties.monitoringSettings.flowLogDestination.customWorkspaceResourceId` | `Microsoft.Mission/virtualEnclaves/monitoringSettings.flowLogDestination.customWorkspaceResourceId` |
 | `properties.monitoringSettings.flowLogDestination.diagnosticSettingsName` | `Microsoft.Mission/virtualEnclaves/monitoringSettings.flowLogDestination.diagnosticSettingsName` |
+| `properties.addressSpaces` | `Microsoft.Mission/virtualEnclaves/addressSpaces` |
+| `properties.addressSpaces[*]` | `Microsoft.Mission/virtualEnclaves/addressSpaces[*]` |
+| `properties.addressSpaces[*].prefixLength` | `Microsoft.Mission/virtualEnclaves/addressSpaces[*].prefixLength` |
+| `properties.addressSpaces[*].addressSpace` | `Microsoft.Mission/virtualEnclaves/addressSpaces[*].addressSpace` |
+| `properties.computedAddressSpaces` | `Microsoft.Mission/virtualEnclaves/computedAddressSpaces` |
+| `properties.computedAddressSpaces[*]` | `Microsoft.Mission/virtualEnclaves/computedAddressSpaces[*]` |
+| `properties.computedAddressSpaces[*].prefixLength` | `Microsoft.Mission/virtualEnclaves/computedAddressSpaces[*].prefixLength` |
+| `properties.computedAddressSpaces[*].addressSpace` | `Microsoft.Mission/virtualEnclaves/computedAddressSpaces[*].addressSpace` |
+| `properties.computedAddressSpaces[*].ownership` | `Microsoft.Mission/virtualEnclaves/computedAddressSpaces[*].ownership` |
+| `properties.networkName` | `Microsoft.Mission/virtualEnclaves/networkName` |
+| `properties.subnetConfigurations` | `Microsoft.Mission/virtualEnclaves/subnetConfigurations` |
+| `properties.subnetConfigurations[*]` | `Microsoft.Mission/virtualEnclaves/subnetConfigurations[*]` |
+| `properties.subnetConfigurations[*].subnetName` | `Microsoft.Mission/virtualEnclaves/subnetConfigurations[*].subnetName` |
+| `properties.subnetConfigurations[*].subnetResourceId` | `Microsoft.Mission/virtualEnclaves/subnetConfigurations[*].subnetResourceId` |
+| `properties.subnetConfigurations[*].networkPrefixSize` | `Microsoft.Mission/virtualEnclaves/subnetConfigurations[*].networkPrefixSize` |
+| `properties.subnetConfigurations[*].subnetDelegation` | `Microsoft.Mission/virtualEnclaves/subnetConfigurations[*].subnetDelegation` |
+| `properties.subnetConfigurations[*].addressPrefix` | `Microsoft.Mission/virtualEnclaves/subnetConfigurations[*].addressPrefix` |
+| `properties.subnetConfigurations[*].networkSecurityGroupResourceId` | `Microsoft.Mission/virtualEnclaves/subnetConfigurations[*].networkSecurityGroupResourceId` |
+| `properties.subnetConfigurations[*].subnetPurpose` | `Microsoft.Mission/virtualEnclaves/subnetConfigurations[*].subnetPurpose` |
+| `properties.allowSubnetCommunication` | `Microsoft.Mission/virtualEnclaves/allowSubnetCommunication` |
 

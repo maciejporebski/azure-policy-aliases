@@ -335,6 +335,7 @@ This repository contains all available resource property aliases for easy refere
 - [Microsoft.Cache/redis/patchSchedules](aliases/Microsoft.Cache/redis-patchSchedules.md)
 - [Microsoft.Cache/redis/accessPolicies](aliases/Microsoft.Cache/redis-accessPolicies.md)
 - [Microsoft.Cache/redis/accessPolicyAssignments](aliases/Microsoft.Cache/redis-accessPolicyAssignments.md)
+- [Microsoft.Cache/redisEnterprise/databases/accessPolicyAssignments](aliases/Microsoft.Cache/redisEnterprise-databases-accessPolicyAssignments.md)
 
 
 ## Microsoft.Capacity
@@ -448,6 +449,7 @@ This repository contains all available resource property aliases for easy refere
 - [Microsoft.Compute/sshPublicKeys](aliases/Microsoft.Compute/sshPublicKeys.md)
 - [Microsoft.Compute/capacityReservationGroups](aliases/Microsoft.Compute/capacityReservationGroups.md)
 - [Microsoft.Compute/capacityReservationGroups/capacityReservations](aliases/Microsoft.Compute/capacityReservationGroups-capacityReservations.md)
+- [Microsoft.Compute/interconnectBlocks](aliases/Microsoft.Compute/interconnectBlocks.md)
 - [Microsoft.Compute/images](aliases/Microsoft.Compute/images.md)
 - [Microsoft.Compute/hostGroups](aliases/Microsoft.Compute/hostGroups.md)
 - [Microsoft.Compute/hostGroups/hosts](aliases/Microsoft.Compute/hostGroups-hosts.md)
@@ -720,6 +722,7 @@ This repository contains all available resource property aliases for easy refere
 - [Microsoft.DBforPostgreSQL/flexibleServers/advancedThreatProtectionSettings](aliases/Microsoft.DBforPostgreSQL/flexibleServers-advancedThreatProtectionSettings.md)
 - [Microsoft.DBforPostgreSQL/flexibleServers/privateEndpointConnections](aliases/Microsoft.DBforPostgreSQL/flexibleServers-privateEndpointConnections.md)
 - [Microsoft.DBforPostgreSQL/flexibleServers/virtualendpoints](aliases/Microsoft.DBforPostgreSQL/flexibleServers-virtualendpoints.md)
+- [Microsoft.DBforPostgreSQL/flexibleServers/dbAgents](aliases/Microsoft.DBforPostgreSQL/flexibleServers-dbAgents.md)
 
 
 ## Microsoft.DesktopVirtualization
@@ -910,6 +913,10 @@ This repository contains all available resource property aliases for easy refere
 - [Microsoft.DurableTask/schedulers/taskhubs](aliases/Microsoft.DurableTask/schedulers-taskhubs.md)
 - [Microsoft.DurableTask/schedulers/retentionpolicies](aliases/Microsoft.DurableTask/schedulers-retentionpolicies.md)
 - [Microsoft.DurableTask/schedulers](aliases/Microsoft.DurableTask/schedulers.md)
+- [Microsoft.DurableTask/schedulers/privateEndpointConnections](aliases/Microsoft.DurableTask/schedulers-privateEndpointConnections.md)
+- [Microsoft.DurableTask/schedulers/transparentDataEncryptions](aliases/Microsoft.DurableTask/schedulers-transparentDataEncryptions.md)
+- [Microsoft.DurableTask/schedulers/failoverInstances](aliases/Microsoft.DurableTask/schedulers-failoverInstances.md)
+- [Microsoft.DurableTask/schedulers/taskhubs/taskqueues](aliases/Microsoft.DurableTask/schedulers-taskhubs-taskqueues.md)
 
 
 ## Microsoft.EdgeOrder
@@ -1401,6 +1408,8 @@ This repository contains all available resource property aliases for easy refere
 - [Microsoft.Network/ddosProtectionPlans](aliases/Microsoft.Network/ddosProtectionPlans.md)
 - [Microsoft.Network/networkProfiles](aliases/Microsoft.Network/networkProfiles.md)
 - [Microsoft.Network/ipAllocations](aliases/Microsoft.Network/ipAllocations.md)
+- [Microsoft.Network/virtualNetworkAppliances](aliases/Microsoft.Network/virtualNetworkAppliances.md)
+- [Microsoft.Network/interconnectGroups](aliases/Microsoft.Network/interconnectGroups.md)
 - [Microsoft.Network/virtualNetworks/subnets](aliases/Microsoft.Network/virtualNetworks-subnets.md)
 - [Microsoft.Network/virtualNetworks/virtualNetworkPeerings](aliases/Microsoft.Network/virtualNetworks-virtualNetworkPeerings.md)
 - [Microsoft.Network/networkSecurityGroups/securityRules](aliases/Microsoft.Network/networkSecurityGroups-securityRules.md)
@@ -1458,6 +1467,8 @@ This repository contains all available resource property aliases for easy refere
 - [Microsoft.Network/networkManagers/verifierWorkspaces/reachabilityAnalysisIntents](aliases/Microsoft.Network/networkManagers-verifierWorkspaces-reachabilityAnalysisIntents.md)
 - [Microsoft.Network/networkManagers/verifierWorkspaces/reachabilityAnalysisRuns](aliases/Microsoft.Network/networkManagers-verifierWorkspaces-reachabilityAnalysisRuns.md)
 - [Microsoft.Network/networkSecurityPerimeters/loggingConfigurations](aliases/Microsoft.Network/networkSecurityPerimeters-loggingConfigurations.md)
+- [Microsoft.Network/networkmanagers/ipampools/staticcidrs](aliases/Microsoft.Network/networkmanagers-ipampools-staticcidrs.md)
+- [Microsoft.Network/virtualHubs/connectionPolicies](aliases/Microsoft.Network/virtualHubs-connectionPolicies.md)
 
 
 ## Microsoft.NetworkCloud

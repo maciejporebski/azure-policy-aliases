@@ -2222,4 +2222,18 @@
 | `properties.typeProperties.servicePrincipalEmbeddedCertPassword.type` | `Microsoft.DataFactory/factories/linkedservices/Office365.typeProperties.servicePrincipalEmbeddedCertPassword.type` |
 | `properties.typeProperties.credential.referenceName` | `Microsoft.DataFactory/factories/linkedservices/AzurePostgreSql.typeProperties.credential.referenceName` |
 | `properties.typeProperties.authentication` | `Microsoft.DataFactory/factories/linkedservices/AzureFunction.typeProperties.authentication` |
+| `properties.typeProperties.authenticationType` | `Microsoft.DataFactory/factories/linkedservices/Warehouse.typeProperties.authenticationType` |
+| `properties.typeProperties.authenticationType` | `Microsoft.DataFactory/factories/linkedservices/Lakehouse.typeProperties.authenticationType` |
+| `properties.typeProperties.credential` | `Microsoft.DataFactory/factories/linkedservices/Warehouse.typeProperties.credential` |
+| `properties.typeProperties.credential` | `Microsoft.DataFactory/factories/linkedservices/Lakehouse.typeProperties.credential` |
+| `properties.typeProperties.credential` | `Microsoft.DataFactory/factories/linkedservices/HDInsight.typeProperties.credential` |
+| `properties.typeProperties.credential.type` | `Microsoft.DataFactory/factories/linkedservices/Warehouse.typeProperties.credential.type` |
+| `properties.typeProperties.credential.type` | `Microsoft.DataFactory/factories/linkedservices/Lakehouse.typeProperties.credential.type` |
+| `properties.typeProperties.credential.type` | `Microsoft.DataFactory/factories/linkedservices/HDInsight.typeProperties.credential.type` |
+| `properties.typeProperties.credential.referenceName` | `Microsoft.DataFactory/factories/linkedservices/Warehouse.typeProperties.credential.referenceName` |
+| `properties.typeProperties.credential.referenceName` | `Microsoft.DataFactory/factories/linkedservices/Lakehouse.typeProperties.credential.referenceName` |
+| `properties.typeProperties.credential.referenceName` | `Microsoft.DataFactory/factories/linkedservices/HDInsight.typeProperties.credential.referenceName` |
+| `properties.typeProperties.securityLevel` | `Microsoft.DataFactory/factories/linkedservices/Netezza.typeProperties.securityLevel` |
+| `properties.typeProperties.clusterResourceGroupAuthType` | `Microsoft.DataFactory/factories/linkedservices/HDInsightOnDemand.typeProperties.clusterResourceGroupAuthType` |
+| `properties.typeProperties.clusterAuthType` | `Microsoft.DataFactory/factories/linkedservices/HDInsight.typeProperties.clusterAuthType` |
 

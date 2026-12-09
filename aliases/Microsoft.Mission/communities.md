@@ -127,4 +127,5 @@
 | `properties.monitoringSettings.flowLogDestination.diagnosticSettingsName` | `Microsoft.Mission/communities/monitoringSettings.flowLogDestination.diagnosticSettingsName` |
 | `properties.addressSpaces` | `Microsoft.Mission/communities/addressSpaces` |
 | `properties.addressSpaces[*]` | `Microsoft.Mission/communities/addressSpaces[*]` |
+| `properties.subnetJoinPolicyMode` | `Microsoft.Mission/communities/subnetJoinPolicyMode` |
 

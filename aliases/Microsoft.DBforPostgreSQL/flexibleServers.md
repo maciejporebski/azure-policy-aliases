@@ -109,4 +109,8 @@
 | `properties.cluster.defaultDatabaseName` | `Microsoft.DBForPostgreSql/flexibleServers/cluster.defaultDatabaseName` |
 | `properties.dataEncryption.primaryFederatedIdentityClientId` | `Microsoft.DBForPostgreSql/flexibleServers/dataEncryption.primaryFederatedIdentityClientId` |
 | `properties.dataEncryption.geoBackupFederatedIdentityClientId` | `Microsoft.DBForPostgreSql/flexibleServers/dataEncryption.geoBackupFederatedIdentityClientId` |
+| `properties.storage.autoGrowMaxThresholdMb` | `Microsoft.DBForPostgreSql/flexibleServers/storage.autoGrowMaxThresholdMb` |
+| `properties.storage.autoGrowIncrementPercent` | `Microsoft.DBForPostgreSql/flexibleServers/storage.autoGrowIncrementPercent` |
+| `properties.backup.immutableBackup` | `Microsoft.DBForPostgreSql/flexibleServers/backup.immutableBackup` |
+| `properties.fipsMode` | `Microsoft.DBForPostgreSql/flexibleServers/fipsMode` |
 

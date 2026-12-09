@@ -154,4 +154,7 @@
 | `properties.typeProperties.computeProperties.pipelineExternalComputeScaleProperties.timeToLive` | `Microsoft.DataFactory/factories/integrationRuntimes/Managed.typeProperties.computeProperties.pipelineExternalComputeScaleProperties.timeToLive` |
 | `properties.typeProperties.computeProperties.pipelineExternalComputeScaleProperties.numberOfPipelineNodes` | `Microsoft.DataFactory/factories/integrationRuntimes/Managed.typeProperties.computeProperties.pipelineExternalComputeScaleProperties.numberOfPipelineNodes` |
 | `properties.typeProperties.computeProperties.pipelineExternalComputeScaleProperties.numberOfExternalNodes` | `Microsoft.DataFactory/factories/integrationRuntimes/Managed.typeProperties.computeProperties.pipelineExternalComputeScaleProperties.numberOfExternalNodes` |
+| `properties.typeProperties.interactiveQuery` | `Microsoft.DataFactory/factories/integrationRuntimes/Managed.typeProperties.interactiveQuery` |
+| `properties.typeProperties.interactiveQuery.status` | `Microsoft.DataFactory/factories/integrationRuntimes/Managed.typeProperties.interactiveQuery.status` |
+| `properties.typeProperties.interactiveQuery.autoTerminationMinutes` | `Microsoft.DataFactory/factories/integrationRuntimes/Managed.typeProperties.interactiveQuery.autoTerminationMinutes` |
 
