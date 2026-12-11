@@ -544,12 +544,6 @@ This repository contains all available resource property aliases for easy refere
 - [Microsoft.CostManagement/ScheduledActions](aliases/Microsoft.CostManagement/ScheduledActions.md)
 
 
-## Microsoft.CustomProviders
-
-- [Microsoft.CustomProviders/resourceProviders](aliases/Microsoft.CustomProviders/resourceProviders.md)
-- [Microsoft.CustomProviders/associations](aliases/Microsoft.CustomProviders/associations.md)
-
-
 ## Microsoft.Dashboard
 
 - [Microsoft.Dashboard/grafana](aliases/Microsoft.Dashboard/grafana.md)
