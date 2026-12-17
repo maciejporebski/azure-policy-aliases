@@ -19,4 +19,5 @@
 | `properties.azureFile.accountKeyVaultProperties` | `Microsoft.App/connectedEnvironments/storages/azureFile.accountKeyVaultProperties` |
 | `properties.azureFile.accountKeyVaultProperties.identity` | `Microsoft.App/connectedEnvironments/storages/azureFile.accountKeyVaultProperties.identity` |
 | `properties.azureFile.accountKeyVaultProperties.keyVaultUrl` | `Microsoft.App/connectedEnvironments/storages/azureFile.accountKeyVaultProperties.keyVaultUrl` |
+| `properties.azureFile.identity` | `Microsoft.App/connectedEnvironments/storages/azureFile.identity` |
 

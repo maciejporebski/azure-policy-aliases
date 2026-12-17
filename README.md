@@ -138,6 +138,8 @@ This repository contains all available resource property aliases for easy refere
 - [Microsoft.App/managedEnvironments/daprComponents/resiliencyPolicies](aliases/Microsoft.App/managedEnvironments-daprComponents-resiliencyPolicies.md)
 - [Microsoft.App/agents](aliases/Microsoft.App/agents.md)
 - [Microsoft.App/agentSpaces](aliases/Microsoft.App/agentSpaces.md)
+- [Microsoft.App/sandboxGroups](aliases/Microsoft.App/sandboxGroups.md)
+- [Microsoft.App/sandboxGroups/vnetConnections](aliases/Microsoft.App/sandboxGroups-vnetConnections.md)
 - [Microsoft.App/containerapps/authconfigs](aliases/Microsoft.App/containerapps-authconfigs.md)
 - [Microsoft.App/managedenvironments/storages](aliases/Microsoft.App/managedenvironments-storages.md)
 - [Microsoft.App/containerapps/sourcecontrols](aliases/Microsoft.App/containerapps-sourcecontrols.md)
@@ -146,6 +148,7 @@ This repository contains all available resource property aliases for easy refere
 - [Microsoft.App/connectedenvironments/storages](aliases/Microsoft.App/connectedenvironments-storages.md)
 - [Microsoft.App/managedenvironments/httprouteconfigs](aliases/Microsoft.App/managedenvironments-httprouteconfigs.md)
 - [Microsoft.App/managedenvironments/maintenanceconfigurations](aliases/Microsoft.App/managedenvironments-maintenanceconfigurations.md)
+- [Microsoft.App/containerapps/privateendpointconnections](aliases/Microsoft.App/containerapps-privateendpointconnections.md)
 
 
 ## Microsoft.AppConfiguration

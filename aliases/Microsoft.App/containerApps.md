@@ -241,4 +241,7 @@
 | `properties.configuration.dapr.appHealth.probeTimeoutMilliseconds` | `Microsoft.App/containerApps/configuration.dapr.appHealth.probeTimeoutMilliseconds` |
 | `properties.configuration.dapr.appHealth.threshold` | `Microsoft.App/containerApps/configuration.dapr.appHealth.threshold` |
 | `properties.configuration.dapr.maxConcurrency` | `Microsoft.App/containerApps/configuration.dapr.maxConcurrency` |
+| `properties.networking` | `Microsoft.App/containerApps/networking` |
+| `properties.networking.outboundVnetSubnetId` | `Microsoft.App/containerApps/networking.outboundVnetSubnetId` |
+| `properties.template.scale.allowScalingRuleOverride` | `Microsoft.App/containerApps/template.scale.allowScalingRuleOverride` |
 

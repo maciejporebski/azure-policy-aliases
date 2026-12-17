@@ -122,4 +122,5 @@
 | `properties.diskEncryptionConfiguration.keyVaultConfiguration.keyUrl` | `Microsoft.App/managedEnvironments/diskEncryptionConfiguration.keyVaultConfiguration.keyUrl` |
 | `properties.diskEncryptionConfiguration.keyVaultConfiguration.auth` | `Microsoft.App/managedEnvironments/diskEncryptionConfiguration.keyVaultConfiguration.auth` |
 | `properties.diskEncryptionConfiguration.keyVaultConfiguration.auth.identity` | `Microsoft.App/managedEnvironments/diskEncryptionConfiguration.keyVaultConfiguration.auth.identity` |
+| `properties.environmentMode` | `Microsoft.App/managedEnvironments/environmentMode` |
 
