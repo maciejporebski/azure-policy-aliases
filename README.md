@@ -386,6 +386,7 @@ This repository contains all available resource property aliases for easy refere
 
 - [Microsoft.CognitiveServices/accounts](aliases/Microsoft.CognitiveServices/accounts.md)
 - [Microsoft.CognitiveServices/accounts/projects](aliases/Microsoft.CognitiveServices/accounts-projects.md)
+- [Microsoft.CognitiveServices/accounts/costControls](aliases/Microsoft.CognitiveServices/accounts-costControls.md)
 - [Microsoft.CognitiveServices/accounts/projects/capabilityhosts](aliases/Microsoft.CognitiveServices/accounts-projects-capabilityhosts.md)
 - [Microsoft.CognitiveServices/accounts/capabilityhosts](aliases/Microsoft.CognitiveServices/accounts-capabilityhosts.md)
 - [Microsoft.CognitiveServices/accounts/connections](aliases/Microsoft.CognitiveServices/accounts-connections.md)
@@ -408,7 +409,6 @@ This repository contains all available resource property aliases for easy refere
 - [Microsoft.CognitiveServices/accounts/managedComputeDeployments](aliases/Microsoft.CognitiveServices/accounts-managedComputeDeployments.md)
 - [Microsoft.CognitiveServices/accounts/managedNetworks/outboundRules](aliases/Microsoft.CognitiveServices/accounts-managedNetworks-outboundRules.md)
 - [Microsoft.CognitiveServices/accounts/adapterDeployments](aliases/Microsoft.CognitiveServices/accounts-adapterDeployments.md)
-- [Microsoft.CognitiveServices/accounts/costControls](aliases/Microsoft.CognitiveServices/accounts-costControls.md)
 - [Microsoft.CognitiveServices/accounts/raiBindings](aliases/Microsoft.CognitiveServices/accounts-raiBindings.md)
 - [Microsoft.CognitiveServices/accounts/raiRegos](aliases/Microsoft.CognitiveServices/accounts-raiRegos.md)
 
