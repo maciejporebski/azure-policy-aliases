@@ -557,4 +557,7 @@
 | `properties.routeMaps` | `Microsoft.Network/virtualHubs/routeMaps` |
 | `properties.routeMaps[*]` | `Microsoft.Network/virtualHubs/routeMaps[*]` |
 | `properties.routeMaps[*].id` | `Microsoft.Network/virtualHubs/routeMaps[*].id` |
+| `properties.addressPrefixV6` | `Microsoft.Network/virtualHubs/addressPrefixV6` |
+| `properties.virtualRouterIpsV6` | `Microsoft.Network/virtualHubs/virtualRouterIpsV6` |
+| `properties.virtualRouterIpsV6[*]` | `Microsoft.Network/virtualHubs/virtualRouterIpsV6[*]` |
 

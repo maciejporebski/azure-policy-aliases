@@ -39,4 +39,7 @@
 | `properties.txtRecords` | `Microsoft.Network/privateDnsZones/PTR/txtRecords` |
 | `properties.txtRecords[*].value` | `Microsoft.Network/privateDnsZones/PTR/txtRecords[*].value` |
 | `properties.txtRecords[*].value[*]` | `Microsoft.Network/privateDnsZones/PTR/txtRecords[*].value[*]` |
+| `properties.trafficManagementProfile` | `Microsoft.Network/privateDnsZones/PTR/trafficManagementProfile` |
+| `properties.trafficManagementProfile.id` | `Microsoft.Network/privateDnsZones/PTR/trafficManagementProfile.id` |
+| `properties.provisioningState` | `Microsoft.Network/privateDnsZones/PTR/provisioningState` |
 
