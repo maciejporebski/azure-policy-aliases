@@ -72,14 +72,4 @@
 | `properties.nvaInterfaceConfigurations[*].type[*]` | `Microsoft.Network/networkVirtualAppliances/nvaInterfaceConfigurations[*].type[*]` |
 | `properties.nvaInterfaceConfigurations[*].name` | `Microsoft.Network/networkVirtualAppliances/nvaInterfaceConfigurations[*].name` |
 | `properties.privateIpAddress` | `Microsoft.Network/networkVirtualAppliances/privateIpAddress` |
-| `properties.addressPrefixV6` | `Microsoft.Network/networkVirtualAppliances/addressPrefixV6` |
-| `properties.virtualApplianceNics[*].publicIpAddressV6` | `Microsoft.Network/networkVirtualAppliances/virtualApplianceNics[*].publicIpAddressV6` |
-| `properties.virtualApplianceNics[*].privateIpAddressV6` | `Microsoft.Network/networkVirtualAppliances/virtualApplianceNics[*].privateIpAddressV6` |
-| `properties.addressFamily` | `Microsoft.Network/networkVirtualAppliances/addressFamily` |
-| `properties.addressFamily[*]` | `Microsoft.Network/networkVirtualAppliances/addressFamily[*]` |
-| `properties.privateIpAddressV6` | `Microsoft.Network/networkVirtualAppliances/privateIpAddressV6` |
-| `properties.migrationStatus` | `Microsoft.Network/networkVirtualAppliances/migrationStatus` |
-| `properties.migrationStatus.migrationType` | `Microsoft.Network/networkVirtualAppliances/migrationStatus.migrationType` |
-| `properties.migrationStatus.migrationPhase` | `Microsoft.Network/networkVirtualAppliances/migrationStatus.migrationPhase` |
-| `properties.migrationStatus.migrationPhaseStatus` | `Microsoft.Network/networkVirtualAppliances/migrationStatus.migrationPhaseStatus` |
 
