@@ -1841,4 +1841,21 @@
 | `properties.applicationGateways[*].properties.entraJWTValidationConfigs[*].id` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].entraJWTValidationConfigs[*].id` |
 | `properties.applicationGateways[*].properties.entraJWTValidationConfigs[*].name` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].entraJWTValidationConfigs[*].name` |
 | `properties.applicationGateways[*].properties.entraJWTValidationConfigs[*].etag` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].entraJWTValidationConfigs[*].etag` |
+| `properties.policySettings.captchaCookieExpirationInMins` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/policySettings.captchaCookieExpirationInMins` |
+| `properties.policySettings.captchaExpirationInMins` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/policySettings.captchaExpirationInMins` |
+| `properties.applicationGateways[*].properties.globalConfiguration.disableDefaultServerHeaderInResponse` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].globalConfiguration.disableDefaultServerHeaderInResponse` |
+| `properties.applicationGateways[*].properties.advancedRoutingMaps` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].advancedRoutingMaps` |
+| `properties.applicationGateways[*].properties.advancedRoutingMaps[*]` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].advancedRoutingMaps[*]` |
+| `properties.applicationGateways[*].properties.advancedRoutingMaps[*].id` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].advancedRoutingMaps[*].id` |
+| `properties.applicationGateways[*].properties.advancedRoutingMaps[*].name` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].advancedRoutingMaps[*].name` |
+| `properties.applicationGateways[*].properties.advancedRoutingMaps[*].etag` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].advancedRoutingMaps[*].etag` |
+| `properties.applicationGateways[*].properties.advancedRoutingMaps[*].type` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].advancedRoutingMaps[*].type` |
+| `properties.applicationGateways[*].properties.advancedRoutingConditionSets` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].advancedRoutingConditionSets` |
+| `properties.applicationGateways[*].properties.advancedRoutingConditionSets[*]` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].advancedRoutingConditionSets[*]` |
+| `properties.applicationGateways[*].properties.advancedRoutingConditionSets[*].id` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].advancedRoutingConditionSets[*].id` |
+| `properties.applicationGateways[*].properties.advancedRoutingConditionSets[*].name` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].advancedRoutingConditionSets[*].name` |
+| `properties.applicationGateways[*].properties.advancedRoutingConditionSets[*].etag` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].advancedRoutingConditionSets[*].etag` |
+| `properties.applicationGateways[*].properties.advancedRoutingConditionSets[*].type` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].advancedRoutingConditionSets[*].type` |
+| `properties.applicationGateways[*].properties.reservedCapacity` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/applicationGateways[*].reservedCapacity` |
+| `properties.tier` | `Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/tier` |
 

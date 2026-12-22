@@ -10,4 +10,6 @@
 | `properties.addressPrefixes` | `Microsoft.Network/networkManagers/ipamPools/addressPrefixes` |
 | `properties.addressPrefixes[*]` | `Microsoft.Network/networkManagers/ipamPools/addressPrefixes[*]` |
 | `properties.provisioningState` | `Microsoft.Network/networkManagers/ipamPools/provisioningState` |
+| `properties.minAllocationSize` | `Microsoft.Network/networkManagers/ipamPools/minAllocationSize` |
+| `properties.maxAllocationSize` | `Microsoft.Network/networkManagers/ipamPools/maxAllocationSize` |
 

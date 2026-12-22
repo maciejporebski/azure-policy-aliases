@@ -144,4 +144,9 @@
 | `properties.authorizations[*].properties.connectionResourceUri` | `Microsoft.Network/expressRouteCircuits/authorizations[*].connectionResourceUri` |
 | `properties.peerings[*].properties.microsoftPeeringConfig.advertisedPublicPrefixInfo` | `Microsoft.Network/expressRouteCircuits/peerings[*].microsoftPeeringConfig.advertisedPublicPrefixInfo` |
 | `properties.peerings[*].properties.microsoftPeeringConfig.advertisedPublicPrefixInfo[*]` | `Microsoft.Network/expressRouteCircuits/peerings[*].microsoftPeeringConfig.advertisedPublicPrefixInfo[*]` |
+| `properties.resiliencyLevel` | `Microsoft.Network/expressRouteCircuits/resiliencyLevel` |
+| `properties.partnerAccountId` | `Microsoft.Network/expressRouteCircuits/partnerAccountId` |
+| `properties.activationKey` | `Microsoft.Network/expressRouteCircuits/activationKey` |
+| `properties.expressRouteLag` | `Microsoft.Network/expressRouteCircuits/expressRouteLag` |
+| `properties.expressRouteLag.id` | `Microsoft.Network/expressRouteCircuits/expressRouteLag.id` |
 

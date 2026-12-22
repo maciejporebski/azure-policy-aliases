@@ -35,4 +35,9 @@
 | `zones[*]` | `Microsoft.Network/bastionHosts/zones[*]` |
 | `properties.enableSessionRecording` | `Microsoft.Network/bastionHosts/enableSessionRecording` |
 | `properties.enablePrivateOnlyBastion` | `Microsoft.Network/bastionHosts/enablePrivateOnlyBastion` |
+| `properties.sessionRecordingConfiguration` | `Microsoft.Network/bastionHosts/sessionRecordingConfiguration` |
+| `properties.sessionRecordingConfiguration.identity` | `Microsoft.Network/bastionHosts/sessionRecordingConfiguration.identity` |
+| `properties.sessionRecordingConfiguration.identity.type` | `Microsoft.Network/bastionHosts/sessionRecordingConfiguration.identity.type` |
+| `properties.sessionRecordingConfiguration.identity.userAssignedIdentityId` | `Microsoft.Network/bastionHosts/sessionRecordingConfiguration.identity.userAssignedIdentityId` |
+| `properties.sessionRecordingConfiguration.blobContainerUri` | `Microsoft.Network/bastionHosts/sessionRecordingConfiguration.blobContainerUri` |
 
