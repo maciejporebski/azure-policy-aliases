@@ -103,8 +103,4 @@
 | `properties.explicitProxy.pacFile` | `Microsoft.Network/firewallPolicies/explicitProxy.pacFile` |
 | `properties.size` | `Microsoft.Network/firewallPolicies/size` |
 | `properties.intrusionDetection.profile` | `Microsoft.Network/firewallPolicies/intrusionDetection.profile` |
-| `properties.kubeSelectorGroups` | `Microsoft.Network/firewallPolicies/kubeSelectorGroups` |
-| `properties.kubeSelectorGroups[*]` | `Microsoft.Network/firewallPolicies/kubeSelectorGroups[*]` |
-| `properties.kubeSelectorGroups[*].id` | `Microsoft.Network/firewallPolicies/kubeSelectorGroups[*].id` |
-| `properties.afcManaged` | `Microsoft.Network/firewallPolicies/afcManaged` |
 

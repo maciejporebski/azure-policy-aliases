@@ -498,11 +498,4 @@
 | `properties.subnet.properties.ipamPoolPrefixAllocations[*].allocatedAddressPrefixes[*]` | `Microsoft.Network/privateEndpoints/subnet.ipamPoolPrefixAllocations[*].allocatedAddressPrefixes[*]` |
 | `properties.networkInterfaces[*].properties.defaultOutboundConnectivityEnabled` | `Microsoft.Network/privateEndpoints/networkInterfaces[*].defaultOutboundConnectivityEnabled` |
 | `properties.ipVersionType` | `Microsoft.Network/privateEndpoints/ipVersionType` |
-| `properties.subnet.properties.serviceGateway` | `Microsoft.Network/privateEndpoints/subnet.serviceGateway` |
-| `properties.subnet.properties.serviceGateway.id` | `Microsoft.Network/privateEndpoints/subnet.serviceGateway.id` |
-| `properties.billingSku` | `Microsoft.Network/privateEndpoints/billingSku` |
-| `properties.privateLinkServiceConnections[*].properties.approvalReference` | `Microsoft.Network/privateEndpoints/privateLinkServiceConnections[*].approvalReference` |
-| `properties.privateLinkServiceConnections[*].properties.approvalReference.privateEndpointId` | `Microsoft.Network/privateEndpoints/privateLinkServiceConnections[*].approvalReference.privateEndpointId` |
-| `properties.manualPrivateLinkServiceConnections[*].properties.approvalReference` | `Microsoft.Network/privateEndpoints/manualPrivateLinkServiceConnections[*].approvalReference` |
-| `properties.manualPrivateLinkServiceConnections[*].properties.approvalReference.privateEndpointId` | `Microsoft.Network/privateEndpoints/manualPrivateLinkServiceConnections[*].approvalReference.privateEndpointId` |
 
